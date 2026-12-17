@@ -10693,6 +10693,11 @@
     <desc>A look back at the 2026 Stanley Cup.</desc>
     <date>2026-12-18</date>
   </programme>
+  <programme channel="219104" start="20261219070000 +0700" stop="20261220070000 +0700">
+    <title lang="zh">Live NHL Ice Hockey</title>
+    <desc>Philadelphia Flyers v Detroit Red Wings (Face-off 12.00am). Coverage of the Eastern Conference match from Xfinity Mobile Arena.</desc>
+    <date>2026-12-19</date>
+  </programme>
 <channel id="408613">
     <display-name lang="Russian Federation">Premier Sports 1 [UK]</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/02/14/20250214020739986975_47.png" />
@@ -10907,9 +10912,94 @@
     <desc>Geneva. Highlights of the Rolex series of Show Jumping</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="408613" start="20261218140000 +0700" stop="20261219070000 +0700">
+  <programme channel="408613" start="20261218140000 +0700" stop="20261218160000 +0700">
     <title lang="zh">European Rugby Champions Cup</title>
     <desc>10bet Lions v Stade Toulousain. Coverage of the Investec Champions Cup</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218160000 +0700" stop="20261218170000 +0700">
+    <title lang="zh">URC in 60</title>
+    <desc>Round 6. Watch all the highlights of the last round of URC</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218170000 +0700" stop="20261218190000 +0700">
+    <title lang="zh">Copa del Rey</title>
+    <desc>Round of 32: Real Ávila CF v Real Madrid. Coverage of the Copa del Rey</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218190000 +0700" stop="20261218193000 +0700">
+    <title lang="zh">Top 14 Highlights</title>
+    <desc>Round 11. Highlights of the latest round from the Top 14</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218193000 +0700" stop="20261218200000 +0700">
+    <title lang="zh">NHL Hockey</title>
+    <desc>Road to the Winter Classic. Watch all the best NHL action</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218200000 +0700" stop="20261218210000 +0700">
+    <title lang="zh">European Rugby Champions Cup</title>
+    <desc>Highlights: Round 2. Watch all the highlights from the latest round of the Investec Champions Cup, the premier cup competition in European rugby</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218210000 +0700" stop="20261218220000 +0700">
+    <title lang="zh">NHL On The Fly</title>
+    <desc>Enjoy all the highlights from the previous evening's NHL action and stay informed with comprehensive post-game analysis, scores, interviews and breaking news</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218220000 +0700" stop="20261218221000 +0700">
+    <title lang="zh">RCD Espanyol – Celta Vigo. LaLiga Highlights</title>
+    <desc>LALIGA match highlights</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218221000 +0700" stop="20261218222000 +0700">
+    <title lang="zh">Real Madrid – CA Osasuna. LaLiga Highlights</title>
+    <desc>LALIGA match highlights</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218222000 +0700" stop="20261218223000 +0700">
+    <title lang="zh">Real Sociedad – Getafe CF. LaLiga Highlights</title>
+    <desc>LALIGA match highlights</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218223000 +0700" stop="20261218224000 +0700">
+    <title lang="zh">Real Club Deportivo de A Coruña – Athletic Club. LaLiga Highlights</title>
+    <desc>LALIGA match highlights</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218224000 +0700" stop="20261218225000 +0700">
+    <title lang="zh">Atlético Madrid – Valencia CF. LaLiga Highlights</title>
+    <desc>LALIGA match highlights</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218225000 +0700" stop="20261218232000 +0700">
+    <title lang="zh">Top 14 Highlights</title>
+    <desc>Round 11. Highlights of the latest round from the Top 14</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261218232000 +0700" stop="20261219011500 +0700">
+    <title lang="zh">Bristol Bears – Munster. European Rugby Champions Cup</title>
+    <desc>Coverage of the Investec Champions Cup</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261219011500 +0700" stop="20261219021500 +0700">
+    <title lang="zh">URC in 60</title>
+    <desc>Round 6. Watch all the highlights of the last round of URC</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261219021500 +0700" stop="20261219051500 +0700">
+    <title lang="zh">⋗ Munster – Scarlets. United Rugby Championship</title>
+    <desc>Coverage of the URC season</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261219051500 +0700" stop="20261219061500 +0700">
+    <title lang="zh">European Rugby Champions Cup</title>
+    <desc>Highlights: Round 2. Watch all the highlights from the latest round of the Investec Champions Cup, the premier cup competition in European rugby</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408613" start="20261219061500 +0700" stop="20261219070000 +0700">
+    <title lang="zh">TBA – TBA. LaLiga</title>
+    <desc>Coverage of the LALIGA season</desc>
     <date>2026-12-18</date>
   </programme>
 <channel id="408658">
@@ -11036,10 +11126,70 @@
     <desc>Watch the greatest players from past years talk about their careers</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="408658" start="20261218140000 +0700" stop="20261219070000 +0700">
+  <programme channel="408658" start="20261218140000 +0700" stop="20261218160000 +0700">
     <title lang="zh">Copa del Rey</title>
     <desc>Round of 32: Granada CF v Athletic Club. Coverage of the Copa del Rey</desc>
     <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261218160000 +0700" stop="20261218163000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Maracana Stadium. Temples of Sport is a series focusing on iconic sporting venues around the globe</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261218163000 +0700" stop="20261218170000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Anfield. Temples of Sport is a series focusing on iconic sporting venues around the globe</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261218170000 +0700" stop="20261218190000 +0700">
+    <title lang="zh">NHL Hockey</title>
+    <desc>St. Louis Blues at Boston Bruins. Coverage of the NHL season 2026/27</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261218190000 +0700" stop="20261218210000 +0700">
+    <title lang="zh">Coppa Italia</title>
+    <desc>Round of 16: Bologna v Palermo. Coverage of the Coppa Italia</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261218210000 +0700" stop="20261218230000 +0700">
+    <title lang="zh">Coppa Italia</title>
+    <desc>Round of 16: Napoli v Fiorentina. Coverage of the Coppa Italia</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261218230000 +0700" stop="20261219000000 +0700">
+    <title lang="zh">European Rugby Champions Cup</title>
+    <desc>Highlights: Round 2. Watch all the highlights from the latest round of the Investec Champions Cup, the premier cup competition in European rugby</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261219000000 +0700" stop="20261219020000 +0700">
+    <title lang="zh">Cardiff – Ulster. United Rugby Championship</title>
+    <desc>Coverage of the URC season</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261219020000 +0700" stop="20261219051500 +0700">
+    <title lang="zh">⋗ Ulster – Ospreys. United Rugby Championship</title>
+    <desc>Coverage of the URC season</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261219051500 +0700" stop="20261219054500 +0700">
+    <title lang="zh">Top 14 Highlights</title>
+    <desc>Round 11. Highlights of the latest round from the Top 14</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261219054500 +0700" stop="20261219060000 +0700">
+    <title lang="zh">Real Madrid – CA Osasuna. LaLiga Highlights</title>
+    <desc>LALIGA match highlights</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261219060000 +0700" stop="20261219070000 +0700">
+    <title lang="zh">NHL Hockey</title>
+    <desc>Stanley Cup Film 2026. Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="408658" start="20261219070000 +0700" stop="20261220070000 +0700">
+    <title lang="zh">⋗ NHL Hockey</title>
+    <desc>Detroit Red Wings at Philadelphia Flyers. Coverage of the NHL season 2026/27</desc>
+    <date>2026-12-19</date>
   </programme>
 <channel id="369809">
     <display-name lang="Singapore">HBO HD</display-name>
@@ -11254,8 +11404,43 @@
     <desc>The home of the biggest stars and El Clasico</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="417364" start="20261218130000 +0700" stop="20261219070000 +0700">
+  <programme channel="417364" start="20261218130000 +0700" stop="20261218160000 +0700">
     <title lang="zh">Tennis: WTA 500 – Pan Pacific Open. Final (Tennis: WTA 500 – Pan Pacific Open)</title>
+    <desc />
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417364" start="20261218160000 +0700" stop="20261218180000 +0700">
+    <title lang="zh">Football: Serie A. Inter – Torino (Calcio: Campionato Italiano Serie A)</title>
+    <desc>All the drama from Italy's top division</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417364" start="20261218180000 +0700" stop="20261218200000 +0700">
+    <title lang="zh">Football: Serie A. Napoli – Milan (Calcio: Campionato Italiano Serie A)</title>
+    <desc>All the drama from Italy's top division</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417364" start="20261218200000 +0700" stop="20261218220000 +0700">
+    <title lang="zh">Football: French Ligue 1. PSG – Paris FC (Ligue 1 McDonald's)</title>
+    <desc>Football spectacle here is created by some of the most popular players of our time</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417364" start="20261218220000 +0700" stop="20261219003000 +0700">
+    <title lang="zh">Football: Serie A. Lazio – Roma (Calcio: Campionato Italiano Serie A)</title>
+    <desc>All the drama from Italy's top division</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417364" start="20261219003000 +0700" stop="20261219024500 +0700">
+    <title lang="zh">Football: Serie A. Frosinone – Lazio (Calcio: Campionato Italiano Serie A), 2026</title>
+    <desc>All the drama from Italy's top division</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417364" start="20261219024500 +0700" stop="20261219050000 +0700">
+    <title lang="zh">Football: Serie A. Lecce – Inter (Calcio: Campionato Italiano Serie A), 2026</title>
+    <desc>All the drama from Italy's top division</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417364" start="20261219050000 +0700" stop="20261219070000 +0700">
+    <title lang="zh">Tennis: WTA 500 Monterrey Open. Final (Tennis: WTA 500 Abierto GNP Seguros)</title>
     <desc />
     <date>2026-12-18</date>
   </programme>
@@ -11343,10 +11528,50 @@
     <desc>All the drama from Italy's top division</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="417351" start="20261218140000 +0700" stop="20261219070000 +0700">
+  <programme channel="417351" start="20261218140000 +0700" stop="20261218160000 +0700">
     <title lang="zh">Football: LaLiga. Real Madrid – Alaves (LaLiga)</title>
     <desc>The home of the biggest stars and El Clasico</desc>
     <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261218160000 +0700" stop="20261218180000 +0700">
+    <title lang="zh">Football: Serie A. Como – Juventus (Calcio: Campionato Italiano Serie A)</title>
+    <desc>All the drama from Italy's top division</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261218180000 +0700" stop="20261218200000 +0700">
+    <title lang="zh">Football: Serie A. Inter – Torino (Calcio: Campionato Italiano Serie A)</title>
+    <desc>All the drama from Italy's top division</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261218200000 +0700" stop="20261218220000 +0700">
+    <title lang="zh">Football: Bundesliga. Hoffenheim – Bayern Munich (1. Bundesliga)</title>
+    <desc>The German top football division, the Bundesliga, is one of the most spectacular leagues in Europe and is marked by dynamic teams, high scores and intense, competitive battles</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261218220000 +0700" stop="20261219003000 +0700">
+    <title lang="zh">Football: LaLiga. Atletico Madrid – Real Betis (LaLiga)</title>
+    <desc>The home of the biggest stars and El Clasico</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261219003000 +0700" stop="20261219023000 +0700">
+    <title lang="zh">Football: LaLiga. Real Madrid – Osasuna (LaLiga)</title>
+    <desc>The home of the biggest stars and El Clasico</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261219023000 +0700" stop="20261219050000 +0700">
+    <title lang="zh">Football: Bundesliga. Bayern Munich – Werder Bremen (1. Bundesliga), 2026</title>
+    <desc>The German top football division, the Bundesliga, is one of the most spectacular leagues in Europe and is marked by dynamic teams, high scores and intense, competitive battles</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261219050000 +0700" stop="20261219070000 +0700">
+    <title lang="zh">Football: LaLiga. Malaga – Barcelona (LaLiga)</title>
+    <desc>The home of the biggest stars and El Clasico</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="417351" start="20261219070000 +0700" stop="20261220070000 +0700">
+    <title lang="zh">Football: Bundesliga. FC Koln – RB Leipzig (1. Bundesliga)</title>
+    <desc>The German top football division, the Bundesliga, is one of the most spectacular leagues in Europe and is marked by dynamic teams, high scores and intense, competitive battles</desc>
+    <date>2026-12-19</date>
   </programme>
 <channel id="369786">
     <display-name lang="Singapore">HBO Family (HD)</display-name>
@@ -12593,14 +12818,29 @@
     <desc>Ander Herrera joins us on Inside Carrington, discussing his time playing under Mauricio Pochettino and what fans can expect from our new Head Coach.</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="12258" start="20261218094500 +0700" stop="20261218101500 +0700">
+  <programme channel="12258" start="20261218094500 +0700" stop="20261218100000 +0700">
+    <title lang="zh">Top 20</title>
+    <desc>Relive some of United's most memorable goals scored on the road against Arsenal.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="12258" start="20261218100000 +0700" stop="20261218101500 +0700">
+    <title lang="zh">New: Inside Carrington</title>
+    <desc>Patrick Chinazaekpere Dorgu joins us on Inside Carrington.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="12258" start="20261218101500 +0700" stop="20261218103000 +0700">
+    <title lang="zh">Podcast</title>
+    <desc>Adam Lawrence, Jim Thwaites and Amir Ibragimov join us on Inside Carrington.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="12258" start="20261218103000 +0700" stop="20261218110000 +0700">
     <title lang="zh">Podcast</title>
     <desc>Women's team head coach Eva Olid joins us on Inside Carrington.</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="12258" start="20261218101500 +0700" stop="20261218111500 +0700">
-    <title lang="zh">Podcast</title>
-    <desc>Adam Lawrence, Jim Thwaites and Amir Ibragimov join us on Inside Carrington.</desc>
+  <programme channel="12258" start="20261218110000 +0700" stop="20261218111500 +0700">
+    <title lang="zh">Top 20</title>
+    <desc>To celebrate 40 years since the appointment of Sir Alex Ferguson, we count down the Top 20 league goals scored during his time as United manager.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261218111500 +0700" stop="20261218120000 +0700">
@@ -12689,8 +12929,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261218220000 +0700" stop="20261218223000 +0700">
-    <title lang="zh">PL Highlights: v Arsenal (A) 25/26</title>
-    <desc>Highlights of the Premier League game against Arsenal.</desc>
+    <title lang="zh">MUW 26/27</title>
+    <desc>Highlights of our Women's League Cup match against Newcastle.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261218223000 +0700" stop="20261218225500 +0700">
@@ -12709,18 +12949,23 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219011500 +0700" stop="20261219013000 +0700">
-    <title lang="zh">Top 20</title>
-    <desc>Relive some of United's most memorable goals scored on the road against Arsenal.</desc>
+    <title lang="zh">New: Press Conference</title>
+    <desc>Pre-match press conference ahead of our Premier League match against Arsenal.</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="12258" start="20261219013000 +0700" stop="20261219020000 +0700">
+  <programme channel="12258" start="20261219013000 +0700" stop="20261219014500 +0700">
     <title lang="zh">PL: Arsenal v United 96/97</title>
     <desc>United Archives 19/2/97. There's always drama when these two meet, and this clash from February 1997 had it in abundance.</desc>
     <date>2026-12-18</date>
   </programme>
+  <programme channel="12258" start="20261219014500 +0700" stop="20261219020000 +0700">
+    <title lang="zh">Top 20</title>
+    <desc>Relive some of United's most memorable goals scored on the road against Arsenal.</desc>
+    <date>2026-12-18</date>
+  </programme>
   <programme channel="12258" start="20261219020000 +0700" stop="20261219023000 +0700">
-    <title lang="zh">PL: Arsenal v United 09/10</title>
-    <desc>United Archives 31/1/10. Buoyed by a midweek League Cup win over Manchester City, Sir Alex's side went in search of a first ever Premier League win at the Emirates Stadium.</desc>
+    <title lang="zh">Podcast</title>
+    <desc>Patrick Chinazaekpere Dorgu joins us on Inside Carrington.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219023000 +0700" stop="20261219030000 +0700">
@@ -12734,8 +12979,8 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219033000 +0700" stop="20261219034500 +0700">
-    <title lang="zh">PL: Arsenal v United 17/18</title>
-    <desc>United Archives 02/12/17.  United made the trip to to the Emirates, with an inspired performance from Jesse Lingard resulting in a Premier League classic.</desc>
+    <title lang="zh">Press Conference</title>
+    <desc>Pre-match press conference ahead of our Premier League match against Arsenal.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219034500 +0700" stop="20261219040000 +0700">
@@ -12749,23 +12994,33 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219043000 +0700" stop="20261219050000 +0700">
-    <title lang="zh">All The Goals: Van Persie</title>
-    <desc>One of Sir Alex's finest signings, Robin van Persie helped secure a historic 20th league title for the Reds. Relive all 58 of his United goals, including his stunning strike against Aston Villa.</desc>
+    <title lang="zh">Podcast</title>
+    <desc>Patrick Chinazaekpere Dorgu joins us on Inside Carrington.</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="12258" start="20261219050000 +0700" stop="20261219053000 +0700">
-    <title lang="zh">Premier League Highlights 26/27</title>
-    <desc>Highlights of our Premier League match against Coventry City.</desc>
+  <programme channel="12258" start="20261219050000 +0700" stop="20261219051500 +0700">
+    <title lang="zh">Press Conference</title>
+    <desc>Pre-match press conference ahead of our Premier League match against Arsenal.</desc>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="12258" start="20261219053000 +0700" stop="20261219060000 +0700">
-    <title lang="zh">U18s Highlights 26/27</title>
-    <desc>Highlights of the U18s game against Sunderland.</desc>
+  <programme channel="12258" start="20261219051500 +0700" stop="20261219053000 +0700">
+    <title lang="zh">PL: Arsenal v United 17/18</title>
+    <desc>United Archives 02/12/17.  United made the trip to to the Emirates, with an inspired performance from Jesse Lingard resulting in a Premier League classic.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="12258" start="20261219053000 +0700" stop="20261219054500 +0700">
+    <title lang="zh">Top 20</title>
+    <desc>Relive some of United's most memorable goals scored on the road against Arsenal.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="12258" start="20261219054500 +0700" stop="20261219060000 +0700">
+    <title lang="zh">Player Spotlight</title>
+    <desc>We sit down with Elisabeth Terland as she discusses family, playing at Old Trafford and growing up as a United fan.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219060000 +0700" stop="20261219061500 +0700">
-    <title lang="zh">Top 20</title>
-    <desc>Relive some of United's most memorable goals scored on the road against Arsenal.</desc>
+    <title lang="zh">U18s Highlights 26/27</title>
+    <desc>Highlights of the U18s game against Sunderland.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219061500 +0700" stop="20261219063000 +0700">
@@ -12774,13 +13029,13 @@
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219063000 +0700" stop="20261219070000 +0700">
-    <title lang="zh">All The Goals: PL Free-Kicks</title>
-    <desc>After Bruno's worldie against Arsenal, watch all 66 of United's direct free-kick goals from the premier Premier League era...</desc>
+    <title lang="zh">MUW 26/27</title>
+    <desc>Highlights of our Women's League Cup match against Newcastle.</desc>
     <date>2026-12-18</date>
   </programme>
   <programme channel="12258" start="20261219070000 +0700" stop="20261220070000 +0700">
-    <title lang="zh">Div 1: Arsenal v United 84/85</title>
-    <desc>United Archives 23/2/85. It was third against fourth as United travelled to Highbury with both teams needing a win to keep pace at the top of Division One.</desc>
+    <title lang="zh">Press Conference</title>
+    <desc>Pre-match press conference ahead of our Premier League match against Arsenal.</desc>
     <date>2026-12-19</date>
   </programme>
 <channel id="445355">
@@ -12792,9 +13047,24 @@
     <desc>Il Milan e in campo e il Club Channel rossonero segue la squadra con cuore e passione</desc>
     <date>2026-12-17</date>
   </programme>
-  <programme channel="445355" start="20261217100500 +0700" stop="20261218070000 +0700">
+  <programme channel="445355" start="20261217100500 +0700" stop="20261217120000 +0700">
     <title lang="zh">Ac Milan – 2026/2027</title>
     <desc>Il Milan e in campo e il Club Channel rossonero segue la squadra con cuore e passione</desc>
     <date>2026-12-17</date>
+  </programme>
+  <programme channel="445355" start="20261217120000 +0700" stop="20261218040000 +0700">
+    <title lang="zh">Milan Tv</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="445355" start="20261218040000 +0700" stop="20261218070000 +0700">
+    <title lang="zh">Milan Tv</title>
+    <desc />
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="445355" start="20261219040000 +0700" stop="20261219070000 +0700">
+    <title lang="zh">Milan Tv</title>
+    <desc />
+    <date>2026-12-18</date>
   </programme>
 </tv>
