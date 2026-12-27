@@ -7156,9 +7156,14 @@
     <desc>A conversation with Crystal Palace manager Thomas Frank.</desc>
     <date>2026-12-28</date>
   </programme>
-  <programme channel="400477" start="20261229053000 +0700" stop="20261229070000 +0700">
+  <programme channel="400477" start="20261229053000 +0700" stop="20261229063000 +0700">
     <title lang="zh">Test Cricket Highlights</title>
     <desc>Australia v New Zealand. Action from the third day of the Third Test in the four-match series from Melbourne Cricket Ground.</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="400477" start="20261229063000 +0700" stop="20261229070000 +0700">
+    <title lang="zh">Live Test Cricket</title>
+    <desc>Australia v New Zealand. Coverage of the fourth day of the Third Test in the four-match series from Melbourne Cricket Ground.</desc>
     <date>2026-12-28</date>
   </programme>
 <channel id="400480">
@@ -10136,10 +10141,45 @@
     <desc>Coverage of the URC season</desc>
     <date>2026-12-27</date>
   </programme>
-  <programme channel="408613" start="20261228024000 +0700" stop="20261228070000 +0700">
+  <programme channel="408613" start="20261228024000 +0700" stop="20261228051500 +0700">
     <title lang="zh">⋗ Munster – Leinster. United Rugby Championship</title>
     <desc>Coverage of the URC season</desc>
     <date>2026-12-27</date>
+  </programme>
+  <programme channel="408613" start="20261228051500 +0700" stop="20261228053000 +0700">
+    <title lang="zh">Real Club Deportivo de A Coruña – Real Madrid. LaLiga Highlights</title>
+    <desc>LALIGA match highlights</desc>
+    <date>2026-12-27</date>
+  </programme>
+  <programme channel="408613" start="20261228053000 +0700" stop="20261228060000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Wembley Stadium. Temples of Sport is a series focusing on iconic sporting venues around the globe</desc>
+    <date>2026-12-27</date>
+  </programme>
+  <programme channel="408613" start="20261228060000 +0700" stop="20261228070000 +0700">
+    <title lang="zh">NHL Hockey</title>
+    <desc>Top 20 Centers. Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion</desc>
+    <date>2026-12-27</date>
+  </programme>
+  <programme channel="408613" start="20261228070000 +0700" stop="20261228100000 +0700">
+    <title lang="zh">⋗ NHL Hockey</title>
+    <desc>Boston Bruins at New Jersey Devils. Coverage of the NHL season 2026/27</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="408613" start="20261228100000 +0700" stop="20261228103000 +0700">
+    <title lang="zh">This is Hockey</title>
+    <desc>Mexico. An exhilarating documentary series produced by the NHL that delves into the burgeoning world of hockey across Latin America and the Caribbean</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="408613" start="20261228103000 +0700" stop="20261228123000 +0700">
+    <title lang="zh">Benetton – Zebre Parma. United Rugby Championship</title>
+    <desc>Coverage of the URC season</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="408613" start="20261228123000 +0700" stop="20261229070000 +0700">
+    <title lang="zh">Sporting Greats ┊ 9</title>
+    <desc>Watch the very best sports people look back over their careers</desc>
+    <date>2026-12-28</date>
   </programme>
 <channel id="408658">
     <display-name lang="Russian Federation">Premier Sports 2 [UK]</display-name>
@@ -10205,10 +10245,45 @@
     <desc>Alpe D'Huez. Temples of Sport is a series focusing on iconic sporting venues around the globe</desc>
     <date>2026-12-27</date>
   </programme>
-  <programme channel="408658" start="20261228030000 +0700" stop="20261228070000 +0700">
+  <programme channel="408658" start="20261228030000 +0700" stop="20261228050000 +0700">
     <title lang="zh">⋗ Stade Toulousain – RC Toulon. Top 14</title>
     <desc>Coverage of the Top 14, the top-tier league in French rugby</desc>
     <date>2026-12-27</date>
+  </programme>
+  <programme channel="408658" start="20261228050000 +0700" stop="20261228060000 +0700">
+    <title lang="zh">NHL On The Fly</title>
+    <desc>Enjoy all the highlights from the previous evening's NHL action and stay informed with comprehensive post-game analysis, scores, interviews and breaking news</desc>
+    <date>2026-12-27</date>
+  </programme>
+  <programme channel="408658" start="20261228060000 +0700" stop="20261228070000 +0700">
+    <title lang="zh">⋗ NHL Hockey</title>
+    <desc>Edmonton Oilers at Columbus Blue Jackets. Coverage of the NHL season 2026/27</desc>
+    <date>2026-12-27</date>
+  </programme>
+  <programme channel="408658" start="20261228090000 +0700" stop="20261228093000 +0700">
+    <title lang="zh">This is Hockey</title>
+    <desc>Jamaica. An exhilarating documentary series produced by the NHL that delves into the burgeoning world of hockey across Latin America and the Caribbean</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="408658" start="20261228093000 +0700" stop="20261228100000 +0700">
+    <title lang="zh">This is Hockey</title>
+    <desc>Mexico. An exhilarating documentary series produced by the NHL that delves into the burgeoning world of hockey across Latin America and the Caribbean</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="408658" start="20261228100000 +0700" stop="20261228120000 +0700">
+    <title lang="zh">Stade Toulousain – RC Toulon. Top 14</title>
+    <desc>Coverage of the Top 14, the top-tier league in French rugby</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="408658" start="20261228120000 +0700" stop="20261228123000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Ascot Racecourse. Temples of Sport is a series focusing on iconic sporting venues around the globe</desc>
+    <date>2026-12-28</date>
+  </programme>
+  <programme channel="408658" start="20261228123000 +0700" stop="20261229070000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>St. Andrews Golf Course. Temples of Sport is a series focusing on iconic sporting venues around the globe</desc>
+    <date>2026-12-28</date>
   </programme>
 <channel id="369809">
     <display-name lang="Singapore">HBO HD</display-name>
